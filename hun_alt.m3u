@@ -405,7 +405,7 @@ https://cdn-euronews.akamaized.net/live/eds/euronews-hu/25075/euronews-hu-avc1_3
 #EXTVLCOPT:network-caching=1000
 https://m3m8.gradetv.net/api/s/ViasatExplore.hu%3ASD%3Ahb888983c2129932b708a8fbd15cd1278.m3u8
 
-#EXTINF:-1 tvg-id="Film.Mánia.hu" tvg-chno="97" tvg-logo="https://raw.githubusercontent.com/SilverHalo56942/huntv/refs/heads/main/icons/Film_Mania.png",Film Mania HD
+#EXTINF:-1 tvg-id="Film.Mánia.hu" tvg-chno="96" tvg-logo="https://raw.githubusercontent.com/SilverHalo56942/huntv/refs/heads/main/icons/Film_Mania.png",Film Mania HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=1000
 https://m3m8.gradetv.net/api/s/FilmMania.hu%3ASD%3Ah7ae0df6fa220ceba59c0965792b3bfbd.m3u8

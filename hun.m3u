@@ -475,32 +475,27 @@ https://cdn-euronews.akamaized.net/live/eds/euronews-hu/25075/euronews-hu-avc1_3
 #EXTVLCOPT:network-caching=1000
 http://141.94.193.53/Viasat_Explore_HD/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-chno="96" tvg-logo="https://raw.githubusercontent.com/SilverHalo56942/huntv/refs/heads/main/icons/Classics_TV_Magyarorszag.png",Classics TV Magyarország
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-#EXTVLCOPT:network-caching=1000
-https://s01.diazol.hu:9152/live.m3u8
-
-#EXTINF:-1 tvg-id="Film.Mánia.hu" tvg-chno="97" tvg-logo="https://raw.githubusercontent.com/SilverHalo56942/huntv/refs/heads/main/icons/Film_Mania.png",Film Mania HD
+#EXTINF:-1 tvg-id="Film.Mánia.hu" tvg-chno="96" tvg-logo="https://raw.githubusercontent.com/SilverHalo56942/huntv/refs/heads/main/icons/Film_Mania.png",Film Mania HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=1000
 http://141.94.193.53/Film_Mania_HD/index.m3u8
 
-#EXTINF:-1 tvg-id="HBO.hu" tvg-chno="98" tvg-logo="https://raw.githubusercontent.com/SilverHalo56942/huntv/refs/heads/main/icons/HBO.png",HBO HD
+#EXTINF:-1 tvg-id="HBO.hu" tvg-chno="97" tvg-logo="https://raw.githubusercontent.com/SilverHalo56942/huntv/refs/heads/main/icons/HBO.png",HBO HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=1000
 http://141.94.193.53/HBO_HD/index.m3u8
 
-#EXTINF:-1 tvg-id="HBO.2.hu" tvg-chno="99" tvg-logo="https://raw.githubusercontent.com/SilverHalo56942/huntv/refs/heads/main/icons/HBO_2.png",HBO 2 HD
+#EXTINF:-1 tvg-id="HBO.2.hu" tvg-chno="98" tvg-logo="https://raw.githubusercontent.com/SilverHalo56942/huntv/refs/heads/main/icons/HBO_2.png",HBO 2 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=1000
 http://141.94.193.53/HBO2_HD/index.m3u8
 
-#EXTINF:-1 tvg-id="HBO.3.hu" tvg-chno="100" tvg-logo="https://raw.githubusercontent.com/SilverHalo56942/huntv/refs/heads/main/icons/HBO_3.png",HBO 3 HD
+#EXTINF:-1 tvg-id="HBO.3.hu" tvg-chno="99" tvg-logo="https://raw.githubusercontent.com/SilverHalo56942/huntv/refs/heads/main/icons/HBO_3.png",HBO 3 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=1000
 http://141.94.193.53/HBO3_HD/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-chno="101" tvg-logo="https://raw.githubusercontent.com/SilverHalo56942/huntv/refs/heads/main/icons/Budapest_Europa_Televizio.png",Budapest Európa Televízió
+#EXTINF:-1 tvg-id="" tvg-chno="100" tvg-logo="https://raw.githubusercontent.com/SilverHalo56942/huntv/refs/heads/main/icons/Budapest_Europa_Televizio.png",Budapest Európa Televízió
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=1000
 https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
