@@ -13,6 +13,7 @@ A lejátszási lista magyar TV-csatornákat tartalmaz csatornalogókkal, valamin
 A fő lejátszási lista:
 
 * [`hun.m3u`](hun.m3u) — Magyar TV-csatornák
+* [`hun_alt.m3u`](hun_alt.m3u) — Tartalék források: ugyanazok a csatornák ugyanazon a csatornaszámon, de másik forrásból. Ha egy csatorna a fő listában akad vagy nem elérhető, érdemes erre a listára váltani. Egyes tartalék források napi időkorláttal működhetnek.
 
 ### Közvetlen hivatkozás
 
@@ -23,6 +24,12 @@ https://raw.githubusercontent.com/SilverHalo56942/huntv/main/hun.m3u
 ```
 
 Ez az URL közvetlenül hozzáadható egy kompatibilis IPTV-lejátszóhoz.
+
+A tartalék lista linkje:
+
+```text
+https://raw.githubusercontent.com/SilverHalo56942/huntv/main/hun_alt.m3u
+```
 
 ## 🖼️ Csatornaikonok
 
@@ -123,6 +130,7 @@ Pull request beküldésekor kérjük, győződj meg arról, hogy:
 ```text
 huntv/
 ├── hun.m3u
+├── hun_alt.m3u
 ├── icons/
 │   ├── ...
 │   └── ...

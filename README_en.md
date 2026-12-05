@@ -9,6 +9,7 @@ The playlist contains Hungarian TV channels with channel logos and, where availa
 The main playlist is:
 
 * [`hun.m3u`](hun.m3u) — Hungarian TV channels
+* [`hun_alt.m3u`](hun_alt.m3u) — Backup sources: the same channels on the same channel numbers, from a different source. If a channel stutters or is unavailable in the main playlist, switch to this one. Some backup sources may have a daily time limit.
 
 ### Direct link
 
@@ -19,6 +20,12 @@ https://raw.githubusercontent.com/SilverHalo56942/huntv/main/hun.m3u
 ```
 
 This URL can be added directly to a compatible IPTV player.
+
+The backup playlist link:
+
+```text
+https://raw.githubusercontent.com/SilverHalo56942/huntv/main/hun_alt.m3u
+```
 
 ## 🖼️ Channel Icons
 
@@ -106,6 +113,7 @@ When submitting a pull request, please make sure that:
 ```text
 huntv/
 ├── hun.m3u
+├── hun_alt.m3u
 ├── icons/
 │   ├── ...
 │   └── ...
