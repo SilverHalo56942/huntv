@@ -410,17 +410,7 @@ https://m3m8.gradetv.net/api/s/ViasatExplore.hu%3ASD%3Ahb888983c2129932b708a8fbd
 #EXTVLCOPT:network-caching=1000
 https://m3m8.gradetv.net/api/s/FilmMania.hu%3ASD%3Ah7ae0df6fa220ceba59c0965792b3bfbd.m3u8
 
-#EXTINF:-1 tvg-id="Apostol.TV.hu" tvg-chno="101" tvg-logo="https://raw.githubusercontent.com/SilverHalo56942/huntv/refs/heads/main/icons/Apostol_TV.png",Apostol TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-#EXTVLCOPT:network-caching=1000
-https://m3m8.gradetv.net/api/s/ApostolTV.hu%3ASD%3A2912.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-chno="108" tvg-logo="https://raw.githubusercontent.com/SilverHalo56942/huntv/refs/heads/main/icons/Loverseny.png",Lóverseny
+#EXTINF:-1 tvg-id="" tvg-chno="104" tvg-logo="https://raw.githubusercontent.com/SilverHalo56942/huntv/refs/heads/main/icons/Loverseny.png",Lóverseny
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 #EXTVLCOPT:network-caching=1000
 https://m3m8.gradetv.net/api/s/Loversenykozvetites.hu%3ASD%3A8729.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-chno="109" tvg-logo="https://raw.githubusercontent.com/SilverHalo56942/huntv/refs/heads/main/icons/PVTV.png",PVTV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-#EXTVLCOPT:network-caching=1000
-https://m3m8.gradetv.net/api/s/PVTV.hu%3ASD%3A11710.m3u8
